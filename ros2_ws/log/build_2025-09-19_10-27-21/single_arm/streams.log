@@ -1,0 +1,60 @@
+[0.006s] Invoking command in '/home/robot/ros2_ws/build/single_arm': AMENT_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/src/openarm_ros2/single_arm/install/single_arm:/opt/ros/humble /usr/bin/cmake /home/robot/ros2_ws/src/openarm_ros2/single_arm -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/single_arm
+[0.056s] -- The C compiler identification is GNU 11.4.0
+[0.103s] -- The CXX compiler identification is GNU 11.4.0
+[0.112s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.181s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.182s] -- Detecting C compile features
+[0.183s] -- Detecting C compile features - done
+[0.184s] -- Detecting CXX compiler ABI info
+[0.255s] -- Detecting CXX compiler ABI info - done
+[0.264s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.264s] -- Detecting CXX compile features
+[0.265s] -- Detecting CXX compile features - done
+[0.267s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.398s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.519s] -- Configuring done
+[0.520s] -- Generating done
+[0.521s] -- Build files have been written to: /home/robot/ros2_ws/build/single_arm
+[0.524s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '0': AMENT_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/src/openarm_ros2/single_arm/install/single_arm:/opt/ros/humble /usr/bin/cmake /home/robot/ros2_ws/src/openarm_ros2/single_arm -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/single_arm
+[0.526s] Invoking command in '/home/robot/ros2_ws/build/single_arm': AMENT_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/src/openarm_ros2/single_arm/install/single_arm:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.561s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '0': AMENT_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/src/openarm_ros2/single_arm/install/single_arm:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.563s] Invoking command in '/home/robot/ros2_ws/build/single_arm': AMENT_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/src/openarm_ros2/single_arm/install/single_arm:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/build/single_arm
+[0.571s] -- Install configuration: ""
+[0.571s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/package_run_dependencies/single_arm
+[0.571s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/parent_prefix_path/single_arm
+[0.571s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/ament_prefix_path.sh
+[0.571s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/ament_prefix_path.dsv
+[0.571s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/path.sh
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/path.dsv
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.bash
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.sh
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.zsh
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.dsv
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/package.dsv
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/packages/single_arm
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/single_armConfig.cmake
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/single_armConfig-version.cmake
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/package.xml
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch
+[0.572s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/rsp.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/moveit_rviz.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/demo.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/setup_assistant.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/static_virtual_joint_tfs.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/spawn_controllers.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/move_group.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/warehouse_db.launch.py
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/pilz_cartesian_limits.yaml
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.urdf.xacro
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/ros2_controllers.yaml
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.ros2_control.xacro
+[0.573s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/moveit_controllers.yaml
+[0.574s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.srdf
+[0.574s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/joint_limits.yaml
+[0.574s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/initial_positions.yaml
+[0.574s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/moveit.rviz
+[0.574s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/kinematics.yaml
+[0.574s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/.setup_assistant
+[0.575s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '0': AMENT_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/src/openarm_ros2/single_arm/install/single_arm:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/build/single_arm

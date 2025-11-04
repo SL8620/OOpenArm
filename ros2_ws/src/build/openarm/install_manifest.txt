@@ -1,0 +1,15 @@
+/home/robot/ros2_ws/src/install/openarm/share/ament_index/resource_index/package_run_dependencies/openarm
+/home/robot/ros2_ws/src/install/openarm/share/ament_index/resource_index/parent_prefix_path/openarm
+/home/robot/ros2_ws/src/install/openarm/share/openarm/environment/ament_prefix_path.sh
+/home/robot/ros2_ws/src/install/openarm/share/openarm/environment/ament_prefix_path.dsv
+/home/robot/ros2_ws/src/install/openarm/share/openarm/environment/path.sh
+/home/robot/ros2_ws/src/install/openarm/share/openarm/environment/path.dsv
+/home/robot/ros2_ws/src/install/openarm/share/openarm/local_setup.bash
+/home/robot/ros2_ws/src/install/openarm/share/openarm/local_setup.sh
+/home/robot/ros2_ws/src/install/openarm/share/openarm/local_setup.zsh
+/home/robot/ros2_ws/src/install/openarm/share/openarm/local_setup.dsv
+/home/robot/ros2_ws/src/install/openarm/share/openarm/package.dsv
+/home/robot/ros2_ws/src/install/openarm/share/ament_index/resource_index/packages/openarm
+/home/robot/ros2_ws/src/install/openarm/share/openarm/cmake/openarmConfig.cmake
+/home/robot/ros2_ws/src/install/openarm/share/openarm/cmake/openarmConfig-version.cmake
+/home/robot/ros2_ws/src/install/openarm/share/openarm/package.xml

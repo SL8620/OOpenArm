@@ -1,0 +1,166 @@
+<?xml version="1.0"?>
+<robot name="openarm" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- 定义可配置参数 -->
+  <xacro:arg name="arm_type" default="v10"/>
+  <xacro:arg name="use_fake_hardware" default="false"/>
+  <xacro:arg name="bimanual" default="true"/>
+  <xacro:arg name="ros2_control" default="true"/>
+  <xacro:arg name="left_can_interface" default="can1"/>
+  <xacro:arg name="right_can_interface" default="can0"/>
+  <xacro:arg name="arm_prefix" default=""/>
+  <xacro:arg name="gazebo" default="false"/>
+
+  <!-- 基座部分 -->
+  <link name="world"/>
+  <joint name="openarm_body_world_joint" type="fixed">
+    <parent link="world"/>
+    <child link="openarm_body_link0"/>
+    <origin rpy="0 0 0" xyz="0 0 0"/>
+  </joint>
+  
+  <link name="openarm_body_link0">
+    <visual name="openarm_body_link0_visual">
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
+      <geometry>
+        <mesh filename="package://openarm_description/meshes/body/v10/visual/body_link0.dae" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+    <collision name="openarm_body_link0_collision">
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
+      <geometry>
+        <mesh filename="package://openarm_description/meshes/body/v10/collision/body_link0_symp.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
+      <mass value="13.89"/>
+      <inertia ixx="1.653" ixy="0.0" ixz="0.0" iyy="1.653" iyz="0.0" izz="0.051"/>
+    </inertial>
+  </link>
+
+  <!-- 左臂连接 -->
+  <joint name="openarm_left_openarm_body_link0_joint" type="fixed">
+    <parent link="openarm_body_link0"/>
+    <child link="openarm_left_link0"/>
+    <origin rpy="-1.5708 0 0" xyz="0.0 0.031 0.698"/>
+  </joint>
+
+  <!-- 右臂连接 -->
+  <joint name="openarm_right_openarm_body_link0_joint" type="fixed">
+    <parent link="openarm_body_link0"/>
+    <child link="openarm_right_link0"/>
+    <origin rpy="1.5708 0 0" xyz="0.0 -0.031 0.698"/>
+  </joint>
+
+  <!-- 直接包含原始的URDF内容（简化版） -->
+  <!-- 这里放置你原始URDF文件中的内容，但移除xacro宏调用 -->
+  <link name="openarm_left_link0">
+    <visual name="openarm_left_link0_visual">
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
+      <geometry>
+        <mesh filename="package://openarm_description/meshes/arm/v10/visual/link0.dae" scale="0.001 -0.001 0.001"/>
+      </geometry>
+    </visual>
+    <collision name="openarm_left_link0_collision">
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
+      <geometry>
+        <mesh filename="package://openarm_description/meshes/arm/v10/collision/link0_symp.stl" scale="0.001 -0.001 0.001"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0.0 0.0 0.0" xyz="-0.0009483362816297526 -0.0001580207020448382 0.03076860287587199"/>
+      <mass value="1.1432284943239561"/>
+      <inertia ixx="0.001128" ixy="-4e-06" ixz="-3.3e-05" iyy="0.000962" iyz="-7e-06" izz="0.00147"/>
+    </inertial>
+  </link>
+
+  <!-- 左臂关节1 -->
+  <joint name="openarm_left_joint1" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0625"/>
+    <parent link="openarm_left_link0"/>
+    <child link="openarm_left_link1"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="40" lower="-3.490659" upper="1.3962629999999998" velocity="16.754666"/>
+  </joint>
+
+  <link name="openarm_left_link1">
+    <visual name="openarm_left_link1_visual">
+      <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625"/>
+      <geometry>
+        <mesh filename="package://openarm_description/meshes/arm/v10/visual/link1.dae" scale="0.001 -0.001 0.001"/>
+      </geometry>
+    </visual>
+    <collision name="openarm_left_link1_collision">
+      <origin rpy="0.0 0.0 0.0" xyz="-0.0 0.0 -0.0625"/>
+      <geometry>
+        <mesh filename="package://openarm_description/meshes/arm/v10/collision/link1_symp.stl" scale="0.001 -0.001 0.001"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin rpy="0.0 0.0 0.0" xyz="0.0011467657911800769 -3.319987657026362e-05 0.05395284380736254"/>
+      <mass value="1.1416684646202298"/>
+      <inertia ixx="0.001567" ixy="-1e-06" ixz="-2.9e-05" iyy="0.001273" iyz="1e-06" izz="0.001016"/>
+    </inertial>
+  </link>
+
+  <!-- 继续添加其他必要的链接和关节... -->
+
+  <!-- 硬件接口 -->
+  <xacro:if value="$(arg ros2_control)">
+    <!-- Left Arm Hardware Interface -->
+    <ros2_control name="openarm_left_hardware_interface" type="system">
+      <hardware>
+        <param name="arm_type">$(arg arm_type)</param>
+        <plugin>openarm_hardware/OpenArm_v10HW</plugin>
+        <param name="can_interface">$(arg left_can_interface)</param>
+        <param name="arm_prefix">left_</param>
+        <param name="hand">True</param>
+        <param name="can_fd">False</param>
+      </hardware>
+      <joint name="openarm_left_joint1">
+        <command_interface name="position"/>
+        <command_interface name="velocity"/>
+        <command_interface name="effort"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="effort">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+      </joint>
+      <!-- 添加其他关节接口... -->
+    </ros2_control>
+
+    <!-- Right Arm Hardware Interface -->
+    <ros2_control name="openarm_right_hardware_interface" type="system">
+      <hardware>
+        <param name="arm_type">$(arg arm_type)</param>
+        <plugin>openarm_hardware/OpenArm_v10HW</plugin>
+        <param name="can_interface">$(arg right_can_interface)</param>
+        <param name="arm_prefix">right_</param>
+        <param name="hand">True</param>
+        <param name="can_fd">False</param>
+      </hardware>
+      <joint name="openarm_right_joint1">
+        <command_interface name="position"/>
+        <command_interface name="velocity"/>
+        <command_interface name="effort"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="effort">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+      </joint>
+      <!-- 添加其他关节接口... -->
+    </ros2_control>
+  </xacro:if>
+
+</robot>

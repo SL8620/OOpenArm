@@ -1,0 +1,6 @@
+Invoking command in '/home/robot/ros2_ws/build/arm_sldasm': /usr/bin/cmake /home/robot/ros2_ws/src/arm_SLDASM -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/arm_sldasm
+Invoked command in '/home/robot/ros2_ws/build/arm_sldasm' returned '0': /usr/bin/cmake /home/robot/ros2_ws/src/arm_SLDASM -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/arm_sldasm
+Invoking command in '/home/robot/ros2_ws/build/arm_sldasm': /usr/bin/cmake --build /home/robot/ros2_ws/build/arm_sldasm -- -j22 -l22
+Invoked command in '/home/robot/ros2_ws/build/arm_sldasm' returned '0': /usr/bin/cmake --build /home/robot/ros2_ws/build/arm_sldasm -- -j22 -l22
+Invoking command in '/home/robot/ros2_ws/build/arm_sldasm': /usr/bin/cmake --install /home/robot/ros2_ws/build/arm_sldasm
+Invoked command in '/home/robot/ros2_ws/build/arm_sldasm' returned '0': /usr/bin/cmake --install /home/robot/ros2_ws/build/arm_sldasm

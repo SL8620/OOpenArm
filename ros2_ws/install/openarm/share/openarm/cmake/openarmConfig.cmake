@@ -1,0 +1,1 @@
+/home/robot/ros2_ws/build/openarm/ament_cmake_core/openarmConfig.cmake

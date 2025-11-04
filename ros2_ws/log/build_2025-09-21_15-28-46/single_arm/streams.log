@@ -1,0 +1,49 @@
+[0.021s] Invoking command in '/home/robot/ros2_ws/build/single_arm': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.062s] [35m[1mConsolidate compiler generated dependencies of target kinematics_analyzer[0m
+[0.082s] [ 50%] [32mBuilding CXX object CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o[0m
+[7.052s] [100%] [32m[1mLinking CXX executable kinematics_analyzer[0m
+[7.396s] [100%] Built target kinematics_analyzer
+[7.408s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '0': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[7.410s] Invoking command in '/home/robot/ros2_ws/build/single_arm': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/build/single_arm
+[7.419s] -- Install configuration: ""
+[7.419s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch
+[7.419s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/rsp.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/moveit_rviz.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/demo.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/knematics.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/setup_assistant.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/static_virtual_joint_tfs.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/spawn_controllers.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/move_group.launch.py
+[7.420s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/warehouse_db.launch.py
+[7.420s] -- Installing: /home/robot/ros2_ws/install/single_arm/lib/single_arm/kinematics_analyzer
+[7.422s] -- Set runtime path of "/home/robot/ros2_ws/install/single_arm/lib/single_arm/kinematics_analyzer" to ""
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/pilz_cartesian_limits.yaml
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.urdf.xacro
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/ros2_controllers.yaml
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.ros2_control.xacro
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/moveit_controllers.yaml
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.srdf
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/joint_limits.yaml
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/initial_positions.yaml
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/moveit.rviz
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/kinematics.yaml
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/.setup_assistant
+[7.423s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/package_run_dependencies/single_arm
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/parent_prefix_path/single_arm
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/ament_prefix_path.sh
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/ament_prefix_path.dsv
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/path.sh
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/path.dsv
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.bash
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.sh
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.zsh
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.dsv
+[7.424s] -- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/package.dsv
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/packages/single_arm
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/single_armConfig.cmake
+[7.424s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/single_armConfig-version.cmake
+[7.425s] -- Up-to-date: /home/robot/ros2_ws/install/single_arm/share/single_arm/package.xml
+[7.426s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '0': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/build/single_arm

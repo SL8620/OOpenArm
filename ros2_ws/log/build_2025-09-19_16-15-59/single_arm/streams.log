@@ -1,0 +1,43 @@
+[0.013s] Invoking command in '/home/robot/ros2_ws/build/single_arm': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target kinematics_analyzer[0m
+[0.066s] [ 50%] [32mBuilding CXX object CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o[0m
+[2.632s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In member function ‘[01m[Kvoid KinematicsAnalyzer::initialize_components()[m[K’:
+[2.632s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:61:50:[m[K [01;31m[Kerror: [m[Kvariable ‘[01m[Kstd::ifstream urdf_file[m[K’ has initializer but incomplete type
+[2.633s]    61 |                 std::ifstream urdf_file(urdf_path[01;31m[K)[m[K
+[2.633s]       |                                                  [01;31m[K^[m[K
+[2.633s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:63:17:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+[2.633s]    63 |                 [01;31m[Kif[m[K (urdf_file.is_open()) {
+[2.633s]       |                 [01;31m[K^~[m[K
+[2.633s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:72:19:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ before ‘[01m[Kelse[m[K’
+[2.633s]    72 |                 } [01;31m[Kelse[m[K {
+[2.633s]       |                   [01;31m[K^~~~[m[K
+[2.633s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:55:79:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.633s]    55 |             if (!this->get_parameter("robot_description", robot_description)) [01;36m[K{[m[K
+[2.633s]       |                                                                               [01;36m[K^[m[K
+[2.639s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.639s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.640s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.640s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.640s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.640s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[2.640s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:73:86:[m[K [01;31m[Kerror: [m[K‘[01m[Kurdf_path[m[K’ was not declared in this scope
+[2.640s]    73 |                     RCLCPP_ERROR(this->get_logger(), "Failed to open URDF file: %s", [01;31m[Kurdf_path[m[K.c_str());
+[2.640s]       |                                                                                      [01;31m[K^~~~~~~~~[m[K
+[2.640s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:77:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[Kcatch[m[K’ before ‘[01m[K}[m[K’ token
+[2.640s]    77 |         [01;31m[K}[m[K
+[2.641s]       |         [01;31m[K^[m[K
+[2.641s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:77:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K([m[K’ before ‘[01m[K}[m[K’ token
+[2.641s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:77:9:[m[K [01;31m[Kerror: [m[Kexpected type-specifier before ‘[01m[K}[m[K’ token
+[2.641s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:77:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K}[m[K’ token
+[2.641s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:77:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[2.641s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:77:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K}[m[K’ token
+[4.683s] gmake[2]: *** [CMakeFiles/kinematics_analyzer.dir/build.make:76：CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o] 错误 1
+[4.683s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/kinematics_analyzer.dir/all] 错误 2
+[4.684s] gmake: *** [Makefile:146：all] 错误 2
+[4.687s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '2': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22

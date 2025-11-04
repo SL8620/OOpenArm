@@ -1,0 +1,75 @@
+[0.012s] Invoking command in '/home/robot/ros2_ws/build/openarm_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/ros2_ws/src/openarm_ros2/openarm_hardware -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/openarm_hardware
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.118s] -- The CXX compiler identification is GNU 11.4.0
+[0.126s] -- Detecting C compiler ABI info
+[0.193s] -- Detecting C compiler ABI info - done
+[0.202s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.202s] -- Detecting C compile features
+[0.203s] -- Detecting C compile features - done
+[0.205s] -- Detecting CXX compiler ABI info
+[0.276s] -- Detecting CXX compiler ABI info - done
+[0.283s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.283s] -- Detecting CXX compile features
+[0.284s] -- Detecting CXX compile features - done
+[0.285s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.448s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.548s] -- Found hardware_interface: 2.51.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[0.585s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.589s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.597s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.609s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.624s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.756s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.757s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.770s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.816s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.818s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.833s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.836s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.844s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.851s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.854s] -- Looking for pthread.h
+[0.920s] -- Looking for pthread.h - found
+[0.920s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.986s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.988s] -- Found Threads: TRUE  
+[1.057s] -- Configuring done
+[1.078s] -- Generating done
+[1.081s] -- Build files have been written to: /home/robot/ros2_ws/build/openarm_hardware
+[1.089s] Invoked command in '/home/robot/ros2_ws/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/ros2_ws/src/openarm_ros2/openarm_hardware -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/openarm_hardware
+[1.090s] Invoking command in '/home/robot/ros2_ws/build/openarm_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/openarm_hardware -- -j22 -l22
+[1.141s] [ 50%] [32mBuilding CXX object CMakeFiles/openarm_hardware.dir/src/v10_simple_hardware.cpp.o[0m
+[3.179s] [100%] [32m[1mLinking CXX shared library libopenarm_hardware.so[0m
+[3.299s] [100%] Built target openarm_hardware
+[3.310s] Invoked command in '/home/robot/ros2_ws/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/openarm_hardware -- -j22 -l22
+[3.312s] Invoking command in '/home/robot/ros2_ws/build/openarm_hardware': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/build/openarm_hardware
+[3.319s] -- Install configuration: ""
+[3.320s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/openarm_hardware.xml
+[3.320s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/lib/libopenarm_hardware.so
+[3.321s] -- Set runtime path of "/home/robot/ros2_ws/install/openarm_hardware/lib/libopenarm_hardware.so" to ""
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/include
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/include/openarm_hardware
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/include/openarm_hardware/visibility_control.h
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/include/openarm_hardware/v10_simple_hardware.hpp
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/environment/library_path.sh
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/environment/library_path.dsv
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/ament_index/resource_index/package_run_dependencies/openarm_hardware
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/ament_index/resource_index/parent_prefix_path/openarm_hardware
+[3.322s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.sh
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.dsv
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/environment/path.sh
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/environment/path.dsv
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/local_setup.bash
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/local_setup.sh
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/local_setup.zsh
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/local_setup.dsv
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/package.dsv
+[3.323s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/ament_index/resource_index/packages/openarm_hardware
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/openarm_hardware
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig.cmake
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig-version.cmake
+[3.324s] -- Installing: /home/robot/ros2_ws/install/openarm_hardware/share/openarm_hardware/package.xml
+[3.326s] Invoked command in '/home/robot/ros2_ws/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/build/openarm_hardware

@@ -1,0 +1,121 @@
+[0.014s] Invoking command in '/home/robot/ros2_ws/build/single_arm': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.054s] [35m[1mConsolidate compiler generated dependencies of target kinematics_analyzer[0m
+[0.077s] [ 50%] [32mBuilding CXX object CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o[0m
+[2.637s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:309:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+[2.637s]   309 | }
+[2.637s]       |  [01;31m[K^[m[K
+[2.638s]       |  [32m[K;[m[K
+[2.646s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In constructor ‘[01m[KKinematicsAnalyzer::KinematicsAnalyzer()[m[K’:
+[2.646s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:23:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgroup_name_[m[K’ was not declared in this scope; did you mean ‘[01m[Kgroup_member[m[K’?
+[2.646s]    23 |         [01;31m[Kgroup_name_[m[K = this->get_parameter("group_name").as_string();
+[2.646s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[2.646s]       |         [32m[Kgroup_member[m[K
+[2.655s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:24:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kend_effector_link_[m[K’ was not declared in this scope
+[2.656s]    24 |         [01;31m[Kend_effector_link_[m[K = this->get_parameter("end_effector_link").as_string();
+[2.656s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.661s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:32:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit_timer_[m[K’ was not declared in this scope
+[2.661s]    32 |         [01;31m[Kinit_timer_[m[K = this->create_wall_timer(
+[2.661s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[2.674s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In member function ‘[01m[Kvoid KinematicsAnalyzer::initialize_components()[m[K’:
+[2.674s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:43:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kinitialized_[m[K’ was not declared in this scope
+[2.674s]    43 |         if ([01;31m[Kinitialized_[m[K) {
+[2.674s]       |             [01;31m[K^~~~~~~~~~~~[m[K
+[2.680s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit_timer_[m[K’ was not declared in this scope
+[2.680s]    44 |             [01;31m[Kinit_timer_[m[K->cancel();
+[2.680s]       |             [01;31m[K^~~~~~~~~~~[m[K
+[2.680s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:61:46:[m[K [01;31m[Kerror: [m[Kvariable ‘[01m[Kstd::ifstream urdf_file[m[K’ has initializer but incomplete type
+[2.680s]    61 |             std::ifstream urdf_file(urdf_path[01;31m[K)[m[K;
+[2.680s]       |                                              [01;31m[K^[m[K
+[2.691s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:86:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kmove_group_interface_[m[K’ was not declared in this scope
+[2.691s]    86 |             [01;31m[Kmove_group_interface_[m[K = std::make_shared<moveit::planning_interface::MoveGroupInterface>(
+[2.691s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.697s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:87:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kgroup_name_[m[K’ was not declared in this scope; did you mean ‘[01m[Kgroup_member[m[K’?
+[2.697s]    87 |                 node_shared_ptr, [01;31m[Kgroup_name_[m[K);
+[2.697s]       |                                  [01;31m[K^~~~~~~~~~~[m[K
+[2.697s]       |                                  [32m[Kgroup_member[m[K
+[2.702s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:91:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kfk_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+[2.703s]    91 |             [01;31m[Kfk_publisher_[m[K = this->create_publisher<geometry_msgs::msg::PoseStamped>("forward_kinematics/pose", 10);
+[2.703s]       |             [01;31m[K^~~~~~~~~~~~~[m[K
+[2.703s]       |             [32m[Krmw_publisher_t[m[K
+[2.716s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:92:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_state_publisher_[m[K’ was not declared in this scope
+[2.717s]    92 |             [01;31m[Kjoint_state_publisher_[m[K = this->create_publisher<sensor_msgs::msg::JointState>("kinematics/joint_states", 10);
+[2.717s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.723s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:95:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kfk_service_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_service_t[m[K’?
+[2.723s]    95 |             [01;31m[Kfk_service_[m[K = this->create_service<moveit_msgs::srv::GetPositionFK>(
+[2.724s]       |             [01;31m[K^~~~~~~~~~~[m[K
+[2.724s]       |             [32m[Krmw_service_t[m[K
+[2.724s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:96:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kcompute_fk_service[m[K’ is not a member of ‘[01m[KKinematicsAnalyzer[m[K’
+[2.724s]    96 |                 "compute_fk", std::bind(&KinematicsAnalyzer::[01;31m[Kcompute_fk_service[m[K, this,
+[2.724s]       |                                                              [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.729s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:99:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kik_service_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_service_t[m[K’?
+[2.729s]    99 |             [01;31m[Kik_service_[m[K = this->create_service<moveit_msgs::srv::GetPositionIK>(
+[2.730s]       |             [01;31m[K^~~~~~~~~~~[m[K
+[2.730s]       |             [32m[Krmw_service_t[m[K
+[2.730s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:100:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kcompute_ik_service[m[K’ is not a member of ‘[01m[KKinematicsAnalyzer[m[K’
+[2.730s]   100 |                 "compute_ik", std::bind(&KinematicsAnalyzer::[01;31m[Kcompute_ik_service[m[K, this,
+[2.730s]       |                                                              [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.733s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:104:13:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_t[m[K’?
+[2.733s]   104 |             [01;31m[Ktimer_[m[K = this->create_wall_timer(
+[2.733s]       |             [01;31m[K^~~~~~[m[K
+[2.733s]       |             [32m[Ktimer_t[m[K
+[2.733s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:106:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kupdate_callback[m[K’ is not a member of ‘[01m[KKinematicsAnalyzer[m[K’
+[2.733s]   106 |                 std::bind(&KinematicsAnalyzer::[01;31m[Kupdate_callback[m[K, this));
+[2.733s]       |                                                [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.740s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:108:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kinitialized_[m[K’ was not declared in this scope
+[2.740s]   108 |             [01;31m[Kinitialized_[m[K = true;
+[2.740s]       |             [01;31m[K^~~~~~~~~~~~[m[K
+[2.745s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:109:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit_timer_[m[K’ was not declared in this scope
+[2.745s]   109 |             [01;31m[Kinit_timer_[m[K->cancel();
+[2.745s]       |             [01;31m[K^~~~~~~~~~~[m[K
+[2.745s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:118:10:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[Kcatch[m[K’ before ‘[01m[Kupdate_callback[m[K’
+[2.745s]   118 |     void [01;31m[Kupdate_callback[m[K()
+[2.745s]       |          [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.745s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:118:10:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K([m[K’ before ‘[01m[Kupdate_callback[m[K’
+[2.745s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:118:10:[m[K [01;31m[Kerror: [m[Kexpected type-specifier before ‘[01m[Kupdate_callback[m[K’
+[2.746s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:119:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K{[m[K’ token
+[2.746s]   119 |     [01;31m[K{[m[K
+[2.746s]       |     [01;31m[K^[m[K
+[2.746s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:118:10:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[2.746s]   118 |     void [01;36m[Kupdate_callback[m[K()
+[2.746s]       |          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[2.752s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:120:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kinitialized_[m[K’ was not declared in this scope
+[2.752s]   120 |         if (![01;31m[Kinitialized_[m[K) return;
+[2.752s]       |              [01;31m[K^~~~~~~~~~~~[m[K
+[2.761s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:124:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kmove_group_interface_[m[K’ was not declared in this scope
+[2.762s]   124 |             auto current_joint_values = [01;31m[Kmove_group_interface_[m[K->getCurrentJointValues();
+[2.762s]       |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.769s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:127:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kkinematic_state_[m[K’ was not declared in this scope; did you mean ‘[01m[Kkinematics[m[K’?
+[2.769s]   127 |             [01;31m[Kkinematic_state_[m[K->setJointGroupPositions(joint_model_group_, current_joint_values);
+[2.769s]       |             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.769s]       |             [32m[Kkinematics[m[K
+[2.778s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:127:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_model_group_[m[K’ was not declared in this scope
+[2.778s]   127 |             kinematic_state_->setJointGroupPositions([01;31m[Kjoint_model_group_[m[K, current_joint_values);
+[2.778s]       |                                                      [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.789s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:130:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcompute_and_publish_fk[m[K’ was not declared in this scope
+[2.789s]   130 |             [01;31m[Kcompute_and_publish_fk[m[K();
+[2.790s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.803s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:133:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcompute_and_publish_jacobian[m[K’ was not declared in this scope
+[2.803s]   133 |             [01;31m[Kcompute_and_publish_jacobian[m[K();
+[2.803s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.813s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:136:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublish_joint_state[m[K’ was not declared in this scope
+[2.813s]   136 |             [01;31m[Kpublish_joint_state[m[K(current_joint_values);
+[2.813s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.813s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:143:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.813s]   143 |     [01;31m[K{[m[K
+[2.813s]       |     [01;31m[K^[m[K
+[2.813s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:172:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.814s]   172 |     [01;31m[K{[m[K
+[2.814s]       |     [01;31m[K^[m[K
+[2.814s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:191:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.814s]   191 |     [01;31m[K{[m[K
+[2.814s]       |     [01;31m[K^[m[K
+[2.814s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:210:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.814s]   210 |     [01;31m[K{[m[K
+[2.814s]       |     [01;31m[K^[m[K
+[2.814s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:244:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.814s]   244 |     [01;31m[K{[m[K
+[2.814s]       |     [01;31m[K^[m[K
+[4.895s] gmake[2]: *** [CMakeFiles/kinematics_analyzer.dir/build.make:76：CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o] 错误 1
+[4.896s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/kinematics_analyzer.dir/all] 错误 2
+[4.896s] gmake: *** [Makefile:146：all] 错误 2
+[4.900s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '2': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22

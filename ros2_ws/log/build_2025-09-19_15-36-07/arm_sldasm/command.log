@@ -1,0 +1,4 @@
+Invoking command in '/home/robot/ros2_ws/build/arm_sldasm': /usr/bin/cmake --build /home/robot/ros2_ws/build/arm_sldasm -- -j22 -l22
+Invoked command in '/home/robot/ros2_ws/build/arm_sldasm' returned '0': /usr/bin/cmake --build /home/robot/ros2_ws/build/arm_sldasm -- -j22 -l22
+Invoking command in '/home/robot/ros2_ws/build/arm_sldasm': /usr/bin/cmake --install /home/robot/ros2_ws/build/arm_sldasm
+Invoked command in '/home/robot/ros2_ws/build/arm_sldasm' returned '0': /usr/bin/cmake --install /home/robot/ros2_ws/build/arm_sldasm

@@ -1,0 +1,640 @@
+[0.014s] Invoking command in '/home/robot/ros2_ws/build/single_arm': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.036s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.130s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.154s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.156s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.159s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.164s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.170s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.188s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.188s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.280s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.314s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.320s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.405s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.416s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.419s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.430s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.451s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.465s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.523s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[0.540s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[0.551s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[0.565s] -- Found moveit_ros_robot_interaction: 2.5.9 (/opt/ros/humble/share/moveit_ros_robot_interaction/cmake)
+[0.612s] -- Configuring done
+[0.643s] -- Generating done
+[0.648s] -- Build files have been written to: /home/robot/ros2_ws/build/single_arm
+[0.688s] [ 50%] [32mBuilding CXX object CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o[0m
+[3.900s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.901s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Request> req,
+[3.901s]       |                                                                [01;31m[K^~~[m[K
+[3.901s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.901s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.901s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.901s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.901s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.902s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.902s]    27 | namespace [01;36m[Ksrv[m[K
+[3.902s]       |           [01;36m[K^~~[m[K
+[3.902s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.902s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.902s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.902s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.902s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.902s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.902s]    31 | namespace [01;36m[Ksrv[m[K
+[3.902s]       |           [01;36m[K^~~[m[K
+[3.902s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.902s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.903s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.903s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.903s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.904s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.904s]    27 | namespace [01;36m[Ksrv[m[K
+[3.905s]       |           [01;36m[K^~~[m[K
+[3.905s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.905s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::srv::GetPositionFK::Request[01;31m[K>[m[K req,
+[3.905s]       |                                                                                           [01;31m[K^[m[K
+[3.905s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.905s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Request> req,
+[3.905s]       |                                                                [01;31m[K^~~[m[K
+[3.905s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.905s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.905s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.906s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.906s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.906s]    27 | namespace [01;36m[Ksrv[m[K
+[3.906s]       |           [01;36m[K^~~[m[K
+[3.906s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.906s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.906s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.906s]    31 | namespace [01;36m[Ksrv[m[K
+[3.906s]       |           [01;36m[K^~~[m[K
+[3.906s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.906s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.906s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.907s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.907s]    27 | namespace [01;36m[Ksrv[m[K
+[3.907s]       |           [01;36m[K^~~[m[K
+[3.907s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.907s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::srv::GetPositionFK::Request[01;31m[K>[m[K req,
+[3.907s]       |                                                                                           [01;31m[K^[m[K
+[3.907s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.907s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Request> req,
+[3.907s]       |                                                                [01;31m[K^~~[m[K
+[3.907s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.907s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.907s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.907s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.907s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.907s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.907s]    27 | namespace [01;36m[Ksrv[m[K
+[3.907s]       |           [01;36m[K^~~[m[K
+[3.907s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.907s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.908s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.908s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.908s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.908s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.908s]    31 | namespace [01;36m[Ksrv[m[K
+[3.908s]       |           [01;36m[K^~~[m[K
+[3.908s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.908s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.908s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.908s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.908s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.908s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.908s]    27 | namespace [01;36m[Ksrv[m[K
+[3.908s]       |           [01;36m[K^~~[m[K
+[3.908s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.908s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::srv::GetPositionFK::Request[01;31m[K>[m[K req,
+[3.908s]       |                                                                                           [01;31m[K^[m[K
+[3.908s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:35:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[3.908s]   128 |     void compute_fk_service(const [01;31m[Kstd[m[K::shared_ptr<moveit_msgs::srv::GetPositionFK::Request> req,
+[3.909s]       |                                   [01;31m[K^~~[m[K
+[3.909s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:64:[m[K [01;31m[Kerror: [m[K‘[01m[Kmoveit_msgs::srv[m[K’ has not been declared
+[3.909s]   128 |     void compute_fk_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Request> req,
+[3.909s]       |                                                                [01;31m[K^~~[m[K
+[3.909s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:128:29:[m[K [01;31m[Kerror: [m[Kclass template placeholder ‘[01m[Kstd::shared_ptr[m[K’ not permitted in this context
+[3.909s]   128 |     void compute_fk_service([01;31m[Kconst[m[K std::shared_ptr<moveit_msgs::srv::GetPositionFK::Request> req,
+[3.909s]       |                             [01;31m[K^~~~~[m[K
+[3.909s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.909s]   129 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Response> res)
+[3.909s]       |                                                         [01;31m[K^~~[m[K
+[3.909s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.909s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.909s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.909s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.909s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.909s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.909s]    27 | namespace [01;36m[Ksrv[m[K
+[3.909s]       |           [01;36m[K^~~[m[K
+[3.909s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.910s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.910s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.910s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.910s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.910s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.910s]    31 | namespace [01;36m[Ksrv[m[K
+[3.910s]       |           [01;36m[K^~~[m[K
+[3.910s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.910s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.910s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.910s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.910s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.910s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.910s]    27 | namespace [01;36m[Ksrv[m[K
+[3.910s]       |           [01;36m[K^~~[m[K
+[3.910s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:85:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.910s]   129 |                            std::shared_ptr<moveit_msgs::srv::GetPositionFK::Response[01;31m[K>[m[K res)
+[3.910s]       |                                                                                     [01;31m[K^[m[K
+[3.910s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.911s]   129 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Response> res)
+[3.911s]       |                                                         [01;31m[K^~~[m[K
+[3.911s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.911s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.911s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.911s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.911s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.911s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.911s]    27 | namespace [01;36m[Ksrv[m[K
+[3.911s]       |           [01;36m[K^~~[m[K
+[3.911s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.911s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.911s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.911s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.911s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.911s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.911s]    31 | namespace [01;36m[Ksrv[m[K
+[3.912s]       |           [01;36m[K^~~[m[K
+[3.912s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.912s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.912s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.912s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.912s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.912s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.912s]    27 | namespace [01;36m[Ksrv[m[K
+[3.912s]       |           [01;36m[K^~~[m[K
+[3.912s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:85:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.912s]   129 |                            std::shared_ptr<moveit_msgs::srv::GetPositionFK::Response[01;31m[K>[m[K res)
+[3.912s]       |                                                                                     [01;31m[K^[m[K
+[3.912s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.912s]   129 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Response> res)
+[3.913s]       |                                                         [01;31m[K^~~[m[K
+[3.913s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.913s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.913s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.913s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.913s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.913s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.913s]    27 | namespace [01;36m[Ksrv[m[K
+[3.913s]       |           [01;36m[K^~~[m[K
+[3.913s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.913s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.913s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.913s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.913s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.913s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.913s]    31 | namespace [01;36m[Ksrv[m[K
+[3.913s]       |           [01;36m[K^~~[m[K
+[3.913s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.913s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.914s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.914s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.914s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.914s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.914s]    27 | namespace [01;36m[Ksrv[m[K
+[3.914s]       |           [01;36m[K^~~[m[K
+[3.914s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:85:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.914s]   129 |                            std::shared_ptr<moveit_msgs::srv::GetPositionFK::Response[01;31m[K>[m[K res)
+[3.914s]       |                                                                                     [01;31m[K^[m[K
+[3.914s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:28:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[3.914s]   129 |                            [01;31m[Kstd[m[K::shared_ptr<moveit_msgs::srv::GetPositionFK::Response> res)
+[3.914s]       |                            [01;31m[K^~~[m[K
+[3.914s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kmoveit_msgs::srv[m[K’ has not been declared
+[3.914s]   129 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK::Response> res)
+[3.914s]       |                                                         [01;31m[K^~~[m[K
+[3.915s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:129:28:[m[K [01;31m[Kerror: [m[Kclass template placeholder ‘[01m[Kstd::shared_ptr[m[K’ not permitted in this context
+[3.915s]   129 |                            [01;31m[Kstd[m[K::shared_ptr<moveit_msgs::srv::GetPositionFK::Response> res)
+[3.915s]       |                            [01;31m[K^~~[m[K
+[3.915s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.915s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Request> req,
+[3.915s]       |                                                                [01;31m[K^~~[m[K
+[3.915s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.915s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.915s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.915s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.915s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.915s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.915s]    27 | namespace [01;36m[Ksrv[m[K
+[3.915s]       |           [01;36m[K^~~[m[K
+[3.915s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.915s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.916s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.916s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.916s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.916s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.916s]    31 | namespace [01;36m[Ksrv[m[K
+[3.916s]       |           [01;36m[K^~~[m[K
+[3.916s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.916s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.916s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.916s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.916s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.916s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.916s]    27 | namespace [01;36m[Ksrv[m[K
+[3.916s]       |           [01;36m[K^~~[m[K
+[3.916s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.916s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::srv::GetPositionIK::Request[01;31m[K>[m[K req,
+[3.917s]       |                                                                                           [01;31m[K^[m[K
+[3.917s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.917s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Request> req,
+[3.917s]       |                                                                [01;31m[K^~~[m[K
+[3.917s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.917s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.917s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.917s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.917s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.917s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.917s]    27 | namespace [01;36m[Ksrv[m[K
+[3.917s]       |           [01;36m[K^~~[m[K
+[3.917s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.917s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.917s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.917s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.917s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.917s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.917s]    31 | namespace [01;36m[Ksrv[m[K
+[3.918s]       |           [01;36m[K^~~[m[K
+[3.918s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.918s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.918s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.918s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.918s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.918s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.918s]    27 | namespace [01;36m[Ksrv[m[K
+[3.918s]       |           [01;36m[K^~~[m[K
+[3.918s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.918s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::srv::GetPositionIK::Request[01;31m[K>[m[K req,
+[3.918s]       |                                                                                           [01;31m[K^[m[K
+[3.918s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.918s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Request> req,
+[3.918s]       |                                                                [01;31m[K^~~[m[K
+[3.918s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.918s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.919s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.919s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.919s]    27 | namespace [01;36m[Ksrv[m[K
+[3.919s]       |           [01;36m[K^~~[m[K
+[3.919s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.919s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.919s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.919s]    31 | namespace [01;36m[Ksrv[m[K
+[3.919s]       |           [01;36m[K^~~[m[K
+[3.919s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.919s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.919s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.919s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.919s]    27 | namespace [01;36m[Ksrv[m[K
+[3.919s]       |           [01;36m[K^~~[m[K
+[3.920s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.920s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::srv::GetPositionIK::Request[01;31m[K>[m[K req,
+[3.920s]       |                                                                                           [01;31m[K^[m[K
+[3.920s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:35:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[3.920s]   150 |     void compute_ik_service(const [01;31m[Kstd[m[K::shared_ptr<moveit_msgs::srv::GetPositionIK::Request> req,
+[3.920s]       |                                   [01;31m[K^~~[m[K
+[3.920s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:64:[m[K [01;31m[Kerror: [m[K‘[01m[Kmoveit_msgs::srv[m[K’ has not been declared
+[3.920s]   150 |     void compute_ik_service(const std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Request> req,
+[3.920s]       |                                                                [01;31m[K^~~[m[K
+[3.920s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:150:29:[m[K [01;31m[Kerror: [m[Kclass template placeholder ‘[01m[Kstd::shared_ptr[m[K’ not permitted in this context
+[3.920s]   150 |     void compute_ik_service([01;31m[Kconst[m[K std::shared_ptr<moveit_msgs::srv::GetPositionIK::Request> req,
+[3.920s]       |                             [01;31m[K^~~~~[m[K
+[3.920s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.920s]   151 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Response> res)
+[3.920s]       |                                                         [01;31m[K^~~[m[K
+[3.920s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.920s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.920s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.920s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.920s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.920s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.920s]    27 | namespace [01;36m[Ksrv[m[K
+[3.920s]       |           [01;36m[K^~~[m[K
+[3.920s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.920s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.920s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.921s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.921s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.921s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.921s]    31 | namespace [01;36m[Ksrv[m[K
+[3.921s]       |           [01;36m[K^~~[m[K
+[3.921s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.921s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.921s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.921s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.921s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.921s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.921s]    27 | namespace [01;36m[Ksrv[m[K
+[3.921s]       |           [01;36m[K^~~[m[K
+[3.921s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:85:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.921s]   151 |                            std::shared_ptr<moveit_msgs::srv::GetPositionIK::Response[01;31m[K>[m[K res)
+[3.921s]       |                                                                                     [01;31m[K^[m[K
+[3.921s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.921s]   151 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Response> res)
+[3.921s]       |                                                         [01;31m[K^~~[m[K
+[3.921s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.921s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.921s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.921s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.921s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.921s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.922s]    27 | namespace [01;36m[Ksrv[m[K
+[3.922s]       |           [01;36m[K^~~[m[K
+[3.922s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.922s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.922s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.922s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.922s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.922s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.922s]    31 | namespace [01;36m[Ksrv[m[K
+[3.922s]       |           [01;36m[K^~~[m[K
+[3.922s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.922s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.922s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.922s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.922s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.922s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.922s]    27 | namespace [01;36m[Ksrv[m[K
+[3.922s]       |           [01;36m[K^~~[m[K
+[3.922s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:85:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.922s]   151 |                            std::shared_ptr<moveit_msgs::srv::GetPositionIK::Response[01;31m[K>[m[K res)
+[3.922s]       |                                                                                     [01;31m[K^[m[K
+[3.922s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.922s]   151 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Response> res)
+[3.922s]       |                                                         [01;31m[K^~~[m[K
+[3.922s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.923s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.923s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.923s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.923s]    27 | namespace [01;36m[Ksrv[m[K
+[3.923s]       |           [01;36m[K^~~[m[K
+[3.923s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.923s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.923s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.923s]    31 | namespace [01;36m[Ksrv[m[K
+[3.923s]       |           [01;36m[K^~~[m[K
+[3.923s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.923s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.923s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.923s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.923s]    27 | namespace [01;36m[Ksrv[m[K
+[3.923s]       |           [01;36m[K^~~[m[K
+[3.923s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:85:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.923s]   151 |                            std::shared_ptr<moveit_msgs::srv::GetPositionIK::Response[01;31m[K>[m[K res)
+[3.923s]       |                                                                                     [01;31m[K^[m[K
+[3.923s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:28:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[3.923s]   151 |                            [01;31m[Kstd[m[K::shared_ptr<moveit_msgs::srv::GetPositionIK::Response> res)
+[3.923s]       |                            [01;31m[K^~~[m[K
+[3.923s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kmoveit_msgs::srv[m[K’ has not been declared
+[3.923s]   151 |                            std::shared_ptr<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK::Response> res)
+[3.924s]       |                                                         [01;31m[K^~~[m[K
+[3.924s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:151:28:[m[K [01;31m[Kerror: [m[Kclass template placeholder ‘[01m[Kstd::shared_ptr[m[K’ not permitted in this context
+[3.924s]   151 |                            [01;31m[Kstd[m[K::shared_ptr<moveit_msgs::srv::GetPositionIK::Response> res)
+[3.924s]       |                            [01;31m[K^~~[m[K
+[3.924s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:200:34:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.924s]   200 |     rclcpp::Service<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK>::SharedPtr fk_service_;
+[3.924s]       |                                  [01;31m[K^~~[m[K
+[3.924s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:200:34:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.924s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.924s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.924s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.924s]    27 | namespace [01;36m[Ksrv[m[K
+[3.924s]       |           [01;36m[K^~~[m[K
+[3.924s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.924s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.924s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.924s]    31 | namespace [01;36m[Ksrv[m[K
+[3.924s]       |           [01;36m[K^~~[m[K
+[3.924s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.924s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.924s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.924s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.924s]    27 | namespace [01;36m[Ksrv[m[K
+[3.924s]       |           [01;36m[K^~~[m[K
+[3.924s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:200:52:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.924s]   200 |     rclcpp::Service<moveit_msgs::srv::GetPositionFK[01;31m[K>[m[K::SharedPtr fk_service_;
+[3.924s]       |                                                    [01;31m[K^[m[K
+[3.924s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:200:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.924s]   200 |     rclcpp::Service<moveit_msgs::srv::GetPositionFK>::[01;31m[KSharedPtr[m[K fk_service_;
+[3.924s]       |                                                       [01;31m[K^~~~~~~~~[m[K
+[3.924s]       |                                                                [32m[K;[m[K
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:200:65:[m[K [01;31m[Kerror: [m[K‘[01m[Kfk_service_[m[K’ does not name a type; did you mean ‘[01m[Krmw_service_t[m[K’?
+[3.925s]   200 |     rclcpp::Service<moveit_msgs::srv::GetPositionFK>::SharedPtr [01;31m[Kfk_service_[m[K;
+[3.925s]       |                                                                 [01;31m[K^~~~~~~~~~~[m[K
+[3.925s]       |                                                                 [32m[Krmw_service_t[m[K
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:201:34:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.925s]   201 |     rclcpp::Service<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK>::SharedPtr ik_service_;
+[3.925s]       |                                  [01;31m[K^~~[m[K
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:201:34:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.925s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.925s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.925s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.925s]    27 | namespace [01;36m[Ksrv[m[K
+[3.925s]       |           [01;36m[K^~~[m[K
+[3.925s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.925s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.925s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.925s]    31 | namespace [01;36m[Ksrv[m[K
+[3.925s]       |           [01;36m[K^~~[m[K
+[3.925s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.925s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.925s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.925s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.925s]    27 | namespace [01;36m[Ksrv[m[K
+[3.925s]       |           [01;36m[K^~~[m[K
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:201:52:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.925s]   201 |     rclcpp::Service<moveit_msgs::srv::GetPositionIK[01;31m[K>[m[K::SharedPtr ik_service_;
+[3.925s]       |                                                    [01;31m[K^[m[K
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:201:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.925s]   201 |     rclcpp::Service<moveit_msgs::srv::GetPositionIK>::[01;31m[KSharedPtr[m[K ik_service_;
+[3.925s]       |                                                       [01;31m[K^~~~~~~~~[m[K
+[3.925s]       |                                                                [32m[K;[m[K
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:201:55:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint KinematicsAnalyzer::SharedPtr[m[K’
+[3.925s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:200:55:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint KinematicsAnalyzer::SharedPtr[m[K’
+[3.926s]   200 |     rclcpp::Service<moveit_msgs::srv::GetPositionFK>::[01;36m[KSharedPtr[m[K fk_service_;
+[3.926s]       |                                                       [01;36m[K^~~~~~~~~[m[K
+[3.926s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:201:65:[m[K [01;31m[Kerror: [m[K‘[01m[Kik_service_[m[K’ does not name a type; did you mean ‘[01m[Krmw_service_t[m[K’?
+[3.926s]   201 |     rclcpp::Service<moveit_msgs::srv::GetPositionIK>::SharedPtr [01;31m[Kik_service_[m[K;
+[3.926s]       |                                                                 [01;31m[K^~~~~~~~~~~[m[K
+[3.926s]       |                                                                 [32m[Krmw_service_t[m[K
+[3.926s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In constructor ‘[01m[KKinematicsAnalyzer::KinematicsAnalyzer()[m[K’:
+[3.926s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:40:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfk_service_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_service_t[m[K’?
+[3.926s]    40 |         [01;31m[Kfk_service_[m[K = this->create_service<moveit_msgs::srv::GetPositionFK>(
+[3.926s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[3.926s]       |         [32m[Krmw_service_t[m[K
+[3.926s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:40:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.926s]    40 |         fk_service_ = this->create_service<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionFK>(
+[3.926s]       |                                                         [01;31m[K^~~[m[K
+[3.927s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:40:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.927s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.927s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.927s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.927s]    27 | namespace [01;36m[Ksrv[m[K
+[3.927s]       |           [01;36m[K^~~[m[K
+[3.927s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.927s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.927s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.927s]    31 | namespace [01;36m[Ksrv[m[K
+[3.927s]       |           [01;36m[K^~~[m[K
+[3.927s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.927s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.927s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.927s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.927s]    27 | namespace [01;36m[Ksrv[m[K
+[3.927s]       |           [01;36m[K^~~[m[K
+[3.927s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:40:29:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[3.927s]    40 |         fk_service_ = this->[01;31m[Kcreate_service<moveit_msgs::srv::GetPositionFK>[m[K(
+[3.927s]       |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.930s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:40:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KKinematicsAnalyzer::create_service<<expression error> >(const char [11], std::_Bind_helper<false, void (KinematicsAnalyzer::*)(...), KinematicsAnalyzer*, const std::_Placeholder<1>&, const std::_Placeholder<2>&>::type)[m[K’
+[3.930s]    40 |         fk_service_ = [01;31m[Kthis->create_service<moveit_msgs::srv::GetPositionFK>([m[K
+[3.930s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.930s]    41 | [01;31m[K            "compute_fk", std::bind(&KinematicsAnalyzer::compute_fk_service, this,[m[K
+[3.930s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.930s]    42 | [01;31m[K                                  std::placeholders::_1, std::placeholders::_2))[m[K;
+[3.930s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.931s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.931s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[3.931s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.931s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.931s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:267:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::create_service(const string&, CallbackT&&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+[3.931s]   267 |   [01;36m[Kcreate_service[m[K(
+[3.931s]       |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[3.931s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:267:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.931s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:40:76:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.931s]    40 |         fk_service_ = [01;31m[Kthis->create_service<moveit_msgs::srv::GetPositionFK>([m[K
+[3.931s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.931s]    41 | [01;31m[K            "compute_fk", std::bind(&KinematicsAnalyzer::compute_fk_service, this,[m[K
+[3.931s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.931s]    42 | [01;31m[K                                  std::placeholders::_1, std::placeholders::_2))[m[K;
+[3.931s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.936s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kik_service_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_service_t[m[K’?
+[3.936s]    44 |         [01;31m[Kik_service_[m[K = this->create_service<moveit_msgs::srv::GetPositionIK>(
+[3.937s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[3.937s]       |         [32m[Krmw_service_t[m[K
+[3.937s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:57:[m[K [01;31m[Kerror: [m[K‘[01m[Ksrv[m[K’ is not a member of ‘[01m[Kmoveit_msgs[m[K’
+[3.937s]    44 |         ik_service_ = this->create_service<moveit_msgs::[01;31m[Ksrv[m[K::GetPositionIK>(
+[3.937s]       |                                                         [01;31m[K^~~[m[K
+[3.937s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:57:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[3.937s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/describe_parameters.hpp:7[m[K,
+[3.937s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/parameter_client.hpp:28[m[K,
+[3.937s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:159[m[K,
+[3.937s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.937s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::srv[m[K’
+[3.937s]    27 | namespace [01;36m[Ksrv[m[K
+[3.937s]       |           [01;36m[K^~~[m[K
+[3.937s] In file included from [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/cancel_goal.hpp:7[m[K,
+[3.937s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/detail/move_group__struct.hpp:1099[m[K,
+[3.937s]                  from [01m[K/opt/ros/humble/include/moveit_msgs/moveit_msgs/action/move_group.hpp:7[m[K,
+[3.938s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:52[m[K,
+[3.938s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.938s] [01m[K/opt/ros/humble/include/action_msgs/action_msgs/srv/detail/cancel_goal__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kaction_msgs::srv[m[K’
+[3.938s]    31 | namespace [01;36m[Ksrv[m[K
+[3.938s]       |           [01;36m[K^~~[m[K
+[3.938s] In file included from [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/frame_graph.hpp:7[m[K,
+[3.938s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:49[m[K,
+[3.938s]                  from [01m[K/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[3.938s]                  from [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:62[m[K,
+[3.938s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:2[m[K:
+[3.938s] [01m[K/opt/ros/humble/include/tf2_msgs/tf2_msgs/srv/detail/frame_graph__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ktf2_msgs::srv[m[K’
+[3.938s]    27 | namespace [01;36m[Ksrv[m[K
+[3.938s]       |           [01;36m[K^~~[m[K
+[3.938s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:29:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[3.938s]    44 |         ik_service_ = this->[01;31m[Kcreate_service<moveit_msgs::srv::GetPositionIK>[m[K(
+[3.938s]       |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.938s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KKinematicsAnalyzer::create_service<<expression error> >(const char [11], std::_Bind_helper<false, void (KinematicsAnalyzer::*)(...), KinematicsAnalyzer*, const std::_Placeholder<1>&, const std::_Placeholder<2>&>::type)[m[K’
+[3.938s]    44 |         ik_service_ = [01;31m[Kthis->create_service<moveit_msgs::srv::GetPositionIK>([m[K
+[3.938s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.938s]    45 | [01;31m[K            "compute_ik", std::bind(&KinematicsAnalyzer::compute_ik_service, this,[m[K
+[3.938s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.938s]    46 | [01;31m[K                                  std::placeholders::_1, std::placeholders::_2))[m[K;
+[3.938s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.938s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.938s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[3.938s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.938s]                  from [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:1[m[K:
+[3.939s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:267:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::create_service(const string&, CallbackT&&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+[3.939s]   267 |   [01;36m[Kcreate_service[m[K(
+[3.939s]       |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[3.939s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:267:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.939s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:44:76:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.939s]    44 |         ik_service_ = [01;31m[Kthis->create_service<moveit_msgs::srv::GetPositionIK>([m[K
+[3.939s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[3.939s]    45 | [01;31m[K            "compute_ik", std::bind(&KinematicsAnalyzer::compute_ik_service, this,[m[K
+[3.939s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.939s]    46 | [01;31m[K                                  std::placeholders::_1, std::placeholders::_2))[m[K;
+[3.939s]       |                                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.949s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In member function ‘[01m[Kvoid KinematicsAnalyzer::compute_fk_service(...)[m[K’:
+[3.949s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:131:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+[3.949s]   131 |         [01;31m[Kres[m[K->pose_stamped.resize(req->fk_link_names.size());
+[3.949s]       |         [01;31m[K^~~[m[K
+[3.952s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:131:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kreq[m[K’ was not declared in this scope
+[3.952s]   131 |         res->pose_stamped.resize([01;31m[Kreq[m[K->fk_link_names.size());
+[3.952s]       |                                  [01;31m[K^~~[m[K
+[3.955s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In member function ‘[01m[Kvoid KinematicsAnalyzer::compute_ik_service(...)[m[K’:
+[3.955s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:154:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kreq[m[K’ was not declared in this scope
+[3.955s]   154 |         if (![01;31m[Kreq[m[K->ik_request.robot_state.joint_state.position.empty())
+[3.955s]       |              [01;31m[K^~~[m[K
+[3.958s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:162:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kreq[m[K’ was not declared in this scope
+[3.958s]   162 |         tf2::fromMsg([01;31m[Kreq[m[K->ik_request.pose_stamped.pose, target_pose);
+[3.958s]       |                      [01;31m[K^~~[m[K
+[3.961s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:175:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+[3.961s]   175 |             [01;31m[Kres[m[K->solution.joint_state.name = joint_model_group_->getVariableNames();
+[3.961s]       |             [01;31m[K^~~[m[K
+[3.964s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:183:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kres[m[K’ was not declared in this scope
+[3.964s]   183 |             [01;31m[Kres[m[K->error_code.val = moveit_msgs::msg::MoveItErrorCodes::NO_IK_SOLUTION;
+[3.964s]       |             [01;31m[K^~~[m[K
+[6.160s] gmake[2]: *** [CMakeFiles/kinematics_analyzer.dir/build.make:76：CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o] 错误 1
+[6.161s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/kinematics_analyzer.dir/all] 错误 2
+[6.161s] gmake: *** [Makefile:146：all] 错误 2
+[6.164s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '2': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22

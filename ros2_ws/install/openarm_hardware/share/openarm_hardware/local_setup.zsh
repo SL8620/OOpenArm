@@ -1,0 +1,1 @@
+/home/robot/ros2_ws/build/openarm_hardware/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,138 @@
+[0.014s] Invoking command in '/home/robot/ros2_ws/src/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/ros2_ws/src/openarm_description -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/src/install/openarm_description
+[0.137s] -- The C compiler identification is GNU 11.4.0
+[0.230s] -- The CXX compiler identification is GNU 11.4.0
+[0.244s] -- Detecting C compiler ABI info
+[0.312s] -- Detecting C compiler ABI info - done
+[0.320s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.320s] -- Detecting C compile features
+[0.320s] -- Detecting C compile features - done
+[0.322s] -- Detecting CXX compiler ABI info
+[0.391s] -- Detecting CXX compiler ABI info - done
+[0.400s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.401s] -- Detecting CXX compile features
+[0.401s] -- Detecting CXX compile features - done
+[0.407s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.533s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.618s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.705s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.705s] -- Configured cppcheck include dirs: 
+[0.705s] -- Configured cppcheck exclude dirs and/or files: 
+[0.708s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.711s] -- Added test 'lint_cmake' to check CMake code style
+[0.713s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.724s] -- Added test 'uncrustify' to check C / C++ code style
+[0.724s] -- Configured uncrustify additional arguments: 
+[0.728s] -- Added test 'xmllint' to check XML markup files
+[0.728s] -- Configuring done
+[0.728s] -- Generating done
+[0.730s] -- Build files have been written to: /home/robot/ros2_ws/src/build/openarm_description
+[0.734s] Invoked command in '/home/robot/ros2_ws/src/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robot/ros2_ws/src/openarm_description -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/src/install/openarm_description
+[0.735s] Invoking command in '/home/robot/ros2_ws/src/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/build/openarm_description -- -j22 -l22
+[0.759s] Invoked command in '/home/robot/ros2_ws/src/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/build/openarm_description -- -j22 -l22
+[0.767s] Invoking command in '/home/robot/ros2_ws/src/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/build/openarm_description
+[0.771s] -- Install configuration: ""
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/launch
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/launch/display_openarm.launch.py
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual
+[0.772s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.stl
+[0.779s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.dae
+[0.792s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.dae
+[0.807s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.stl
+[0.819s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.dae
+[0.826s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.stl
+[0.840s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.dae
+[0.851s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.stl
+[0.860s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.stl
+[0.874s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.dae
+[0.882s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.stl
+[0.894s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.stl
+[0.903s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.stl
+[0.916s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.dae
+[0.926s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.dae
+[0.944s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.dae
+[0.959s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision
+[0.959s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link0_symp.stl
+[0.960s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link5_symp.stl
+[0.962s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link4_symp.stl
+[0.965s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link3_symp.stl
+[0.966s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link7_symp.stl
+[0.967s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link6_symp.stl
+[0.967s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link2_symp.stl
+[0.967s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link1_symp.stl
+[0.968s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee
+[0.968s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand
+[0.968s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual
+[0.968s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.stl
+[0.969s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.dae
+[0.980s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/hand.dae
+[0.987s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision
+[0.987s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/finger.stl
+[0.987s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/hand.stl
+[0.988s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body
+[0.988s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body/v10
+[0.988s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body/v10/visual
+[0.988s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.stl
+[1.006s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.dae
+[1.015s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body/v10/collision
+[1.015s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/meshes/body/v10/collision/body_link0_symp.stl
+[1.016s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/rviz
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/rviz/bimanual.rviz
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/rviz/arm_only.rviz
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/arm
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/arm/openarm_macro.xacro
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/arm/openarm_arm.xacro
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ee
+[1.017s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand.xacro
+[1.018s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_macro.xacro
+[1.018s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_arguments.xacro
+[1.018s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ee/ee_with_one_link.xacro
+[1.018s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/body
+[1.018s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/body/openarm_body_macro.xacro
+[1.018s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/body/openarm_body.xacro
+[1.019s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ros2_control
+[1.019s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.ros2_control.xacro
+[1.019s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.bimanual.ros2_control.xacro
+[1.019s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/robot
+[1.019s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/robot/v10.urdf.xacro
+[1.020s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/robot/openarm_single.urdf
+[1.020s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/robot/openarm_bimanual.urdf
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/urdf/robot/openarm_robot.xacro
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm/v10
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_link.yaml
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm/v10/inertials.yaml
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm/v10/joint_limits.yaml
+[1.021s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm/v10/kinematics.yaml
+[1.022s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_offset.yaml
+[1.022s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/body
+[1.022s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/body/v10
+[1.022s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/body/v10/kinematics_link.yaml
+[1.022s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/body/v10/inertials.yaml
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/body/v10/kinematics.yaml
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/hand
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/hand/openarm_hand
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics_link.yaml
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/hand/openarm_hand/inertials.yaml
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/hand/openarm_hand/joint_limits.yaml
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics.yaml
+[1.023s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/ament_index/resource_index/package_run_dependencies/openarm_description
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/ament_index/resource_index/parent_prefix_path/openarm_description
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/environment/ament_prefix_path.sh
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/environment/ament_prefix_path.dsv
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/environment/path.sh
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/environment/path.dsv
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/local_setup.bash
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/local_setup.sh
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/local_setup.zsh
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/local_setup.dsv
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/package.dsv
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/ament_index/resource_index/packages/openarm_description
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig.cmake
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig-version.cmake
+[1.024s] -- Installing: /home/robot/ros2_ws/src/install/openarm_description/share/openarm_description/package.xml
+[1.026s] Invoked command in '/home/robot/ros2_ws/src/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/build/openarm_description

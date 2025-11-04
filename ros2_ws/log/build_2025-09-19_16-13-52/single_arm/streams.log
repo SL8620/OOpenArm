@@ -1,0 +1,30 @@
+[0.015s] Invoking command in '/home/robot/ros2_ws/build/single_arm': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22
+[0.058s] [35m[1mConsolidate compiler generated dependencies of target kinematics_analyzer[0m
+[0.078s] [ 50%] [32mBuilding CXX object CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o[0m
+[2.648s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In member function ‘[01m[Kvoid KinematicsAnalyzer::initialize_components()[m[K’:
+[2.648s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:61:50:[m[K [01;31m[Kerror: [m[Kvariable ‘[01m[Kstd::ifstream urdf_file[m[K’ has initializer but incomplete type
+[2.648s]    61 |                 std::ifstream urdf_file(urdf_path[01;31m[K)[m[K;
+[2.649s]       |                                                  [01;31m[K^[m[K
+[2.649s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[Kcatch[m[K’ before ‘[01m[Knode_shared_ptr[m[K’
+[2.649s]    79 |         auto [01;31m[Knode_shared_ptr[m[K = shared_from_this();
+[2.649s]       |              [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.649s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:14:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K([m[K’ before ‘[01m[Knode_shared_ptr[m[K’
+[2.653s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:14:[m[K [01;31m[Kerror: [m[K‘[01m[Knode_shared_ptr[m[K’ does not name a type
+[2.653s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:30:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K=[m[K’ token
+[2.653s]    79 |         auto node_shared_ptr [01;31m[K=[m[K shared_from_this();
+[2.653s]       |                              [01;31m[K^[m[K
+[2.653s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:14:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[2.653s]    79 |         auto [01;36m[Knode_shared_ptr[m[K = shared_from_this();
+[2.653s]       |              [01;36m[K^~~~~~~~~~~~~~~[m[K
+[2.653s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:30:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K=[m[K’ token
+[2.653s]    79 |         auto node_shared_ptr [01;31m[K=[m[K shared_from_this();
+[2.653s]       |                              [01;31m[K^[m[K
+[2.653s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:79:30:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K=[m[K’ token
+[2.668s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K At global scope:
+[2.668s] [01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:310:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+[2.668s]   310 | [01;31m[K}[m[K
+[2.668s]       | [01;31m[K^[m[K
+[5.246s] gmake[2]: *** [CMakeFiles/kinematics_analyzer.dir/build.make:76：CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o] 错误 1
+[5.246s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/kinematics_analyzer.dir/all] 错误 2
+[5.247s] gmake: *** [Makefile:146：all] 错误 2
+[5.251s] Invoked command in '/home/robot/ros2_ws/build/single_arm' returned '2': CMAKE_PREFIX_PATH=/home/robot/ros2_ws/install/openarm_description:/home/robot/ros2_ws/install/single_arm:/home/robot/ros2_ws/install/openarm:/home/robot/ros2_ws/install/openarm_hardware:/home/robot/ros2_ws/install/openarm_bimanual_moveit_config:/home/robot/ros2_ws/install/openarm_can:/home/robot/ros2_ws/install/openarm_bringup:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/build/single_arm -- -j22 -l22

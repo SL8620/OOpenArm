@@ -1,0 +1,9 @@
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/uninstall.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/arm_sldasm_uninstall.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/test.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/edit_cache.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/rebuild_cache.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/list_install_components.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/install.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/install/local.dir
+/home/robot/ros2_ws/build/arm_sldasm/CMakeFiles/install/strip.dir

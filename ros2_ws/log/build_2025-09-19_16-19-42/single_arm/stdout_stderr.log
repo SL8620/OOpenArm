@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target kinematics_analyzer[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o[0m
+[01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:[m[K In member function ‘[01m[Kvoid KinematicsAnalyzer::initialize_components()[m[K’:
+[01m[K/home/robot/ros2_ws/src/openarm_ros2/single_arm/src/kinematics_analyzer.cpp:61:50:[m[K [01;31m[Kerror: [m[Kvariable ‘[01m[Kstd::ifstream urdf_file[m[K’ has initializer but incomplete type
+   61 |                 std::ifstream urdf_file(urdf_path[01;31m[K)[m[K;
+      |                                                  [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/kinematics_analyzer.dir/build.make:76：CMakeFiles/kinematics_analyzer.dir/src/kinematics_analyzer.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/kinematics_analyzer.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

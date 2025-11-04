@@ -1,0 +1,54 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/robot/ros2_ws/build/single_arm
+-- Install configuration: ""
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/package_run_dependencies/single_arm
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/parent_prefix_path/single_arm
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/ament_prefix_path.sh
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/ament_prefix_path.dsv
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/path.sh
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/environment/path.dsv
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.bash
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.sh
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.zsh
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/local_setup.dsv
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/package.dsv
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/ament_index/resource_index/packages/single_arm
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/single_armConfig.cmake
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/cmake/single_armConfig-version.cmake
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/package.xml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/rsp.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/moveit_rviz.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/demo.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/setup_assistant.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/static_virtual_joint_tfs.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/spawn_controllers.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/move_group.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/launch/warehouse_db.launch.py
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/pilz_cartesian_limits.yaml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.urdf.xacro
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/ros2_controllers.yaml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.ros2_control.xacro
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/moveit_controllers.yaml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/openarm.srdf
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/joint_limits.yaml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/initial_positions.yaml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/moveit.rviz
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/config/kinematics.yaml
+-- Installing: /home/robot/ros2_ws/install/single_arm/share/single_arm/.setup_assistant

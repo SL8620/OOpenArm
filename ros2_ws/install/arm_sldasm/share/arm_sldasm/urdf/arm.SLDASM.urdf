@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="arm.SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-4.57316476354386E-16 -0.00290609307783551 0.00578439293532452"
+        rpy="0 0 0" />
+      <mass
+        value="0.104725409482022" />
+      <inertia
+        ixx="5.8079666553455E-05"
+        ixy="-7.23240405502064E-19"
+        ixz="-4.26031102689311E-19"
+        iyy="0.000325896783897922"
+        iyz="-6.55635979649571E-06"
+        izz="0.000286251487222799" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Link1">
+    <inertial>
+      <origin
+        xyz="-0.00135261991160295 -0.02761022234584 0.000841760459597281"
+        rpy="0 0 0" />
+      <mass
+        value="0.364939354423416" />
+      <inertia
+        ixx="0.000264528291247702"
+        ixy="1.72119073401036E-08"
+        ixz="-3.19871705231024E-06"
+        iyy="0.000404121722514828"
+        iyz="-2.63020437109555E-08"
+        izz="0.000261188158472644" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint1"
+    type="revolute">
+    <origin
+      xyz="0 0.0585 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Link1" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+  <link
+    name="Link2">
+    <inertial>
+      <origin
+        xyz="-0.0285168508941305 -0.005276726474113 3.5270513271575E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.392492333524174" />
+      <inertia
+        ixx="0.000415540097921804"
+        ixy="1.44919457480515E-07"
+        ixz="-1.14928150255677E-08"
+        iyy="0.00028216093750585"
+        iyz="-5.10855502237812E-10"
+        izz="0.000266435367546236" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.96078431372549 0.96078431372549 0.964705882352941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint2"
+    type="revolute">
+    <origin
+      xyz="0.0301 0.06 0"
+      rpy="0 0 0" />
+    <parent
+      link="Link1" />
+    <child
+      link="Link2" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+  <link
+    name="Link3">
+    <inertial>
+      <origin
+        xyz="0.00840143725597665 -3.44557801576703E-05 -0.0037176681243087"
+        rpy="0 0 0" />
+      <mass
+        value="0.239532828104235" />
+      <inertia
+        ixx="8.96115280323863E-05"
+        ixy="-1.85272788160986E-08"
+        ixz="-1.85914075771497E-06"
+        iyy="8.62664634044271E-05"
+        iyz="-5.6004040200855E-08"
+        izz="8.5422667677341E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint3"
+    type="revolute">
+    <origin
+      xyz="-0.0301 0 -0.06625"
+      rpy="0 0 0" />
+    <parent
+      link="Link2" />
+    <child
+      link="Link3" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+  <link
+    name="Link4">
+    <inertial>
+      <origin
+        xyz="0.00292728312526119 -0.030102246622552 0.0228922037823224"
+        rpy="0 0 0" />
+      <mass
+        value="0.201255675244617" />
+      <inertia
+        ixx="0.000294337679843875"
+        ixy="-5.97084837220614E-08"
+        ixz="1.53279776273362E-05"
+        iyy="0.000264512363389918"
+        iyz="2.95853714951885E-06"
+        izz="0.000116603996082087" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint4"
+    type="revolute">
+    <origin
+      xyz="0 0.03155 -0.15375"
+      rpy="0 0 0" />
+    <parent
+      link="Link3" />
+    <child
+      link="Link4" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+  <link
+    name="Link5">
+    <inertial>
+      <origin
+        xyz="0.00123548447443594 0.00117408698939289 0.0352974458831951"
+        rpy="0 0 0" />
+      <mass
+        value="0.160658814138908" />
+      <inertia
+        ixx="0.000119814682599933"
+        ixy="1.7835616542833E-06"
+        ixz="1.03779770580079E-06"
+        iyy="0.000126763878624673"
+        iyz="-1.11028704950431E-06"
+        izz="5.7555241100117E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 2" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint5"
+    type="revolute">
+    <origin
+      xyz="0 -0.0315 -0.0955"
+      rpy="0 0 0" />
+    <parent
+      link="Link4" />
+    <child
+      link="Link5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+  <link
+    name="Link6">
+    <inertial>
+      <origin
+        xyz="-9.42250218636913E-07 0.0207418373249332 0.00433454096856395"
+        rpy="0 0 0" />
+      <mass
+        value="0.168169001474423" />
+      <inertia
+        ixx="6.93046372625397E-05"
+        ixy="-5.32093304188154E-10"
+        ixz="-2.71965267592849E-08"
+        iyy="8.25585915236291E-05"
+        iyz="6.26072024679683E-08"
+        izz="4.16395241924416E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 2" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint6"
+    type="revolute">
+    <origin
+      xyz="0 -0.0172 -0.0455"
+      rpy="0 0 0" />
+    <parent
+      link="Link5" />
+    <child
+      link="Link6" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+  <link
+    name="Link7">
+    <inertial>
+      <origin
+        xyz="-0.00021657624753031 -5.78986996430247E-05 0.0162900684602921"
+        rpy="0 0 0" />
+      <mass
+        value="0.141785195484688" />
+      <inertia
+        ixx="3.89767906955448E-05"
+        ixy="2.71934625462864E-08"
+        ixz="-2.40388907696398E-08"
+        iyy="4.00015678290917E-05"
+        iyz="4.18357389463974E-08"
+        izz="5.82972286416523E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 2" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="/home/robot/ros2_ws/src/arm_SLDASM/meshes/Link7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint7"
+    type="revolute">
+    <origin
+      xyz="0 0.0177 -0.0955"
+      rpy="0 0 0" />
+    <parent
+      link="Link6" />
+    <child
+      link="Link7" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="100"
+      velocity="100" />
+  </joint>
+</robot>

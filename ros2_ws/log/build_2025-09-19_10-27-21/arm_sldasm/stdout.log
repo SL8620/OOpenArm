@@ -1,0 +1,31 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/robot/ros2_ws/build/arm_sldasm
+-- Install configuration: ""
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/config
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/config/joint_names_arm.SLDASM.yaml
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/launch
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/launch/display.launch
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/launch/gazebo.launch
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/launch/display.launch.py
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link5.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link4.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link6.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link3.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link7.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link1.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/Link2.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/meshes/base_link.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/arm.SLDASM.csv
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link5.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link4.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link6.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link3.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link7.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link1.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/Link2.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/base_link.STL
+-- Up-to-date: /home/robot/ros2_ws/install/arm_sldasm/share/arm_sldasm/urdf/arm.SLDASM.urdf

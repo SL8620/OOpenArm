@@ -1,0 +1,4 @@
+Invoking command in '/home/robot/ros2_ws/src/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/build/openarm_description -- -j22 -l22
+Invoked command in '/home/robot/ros2_ws/src/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/build/openarm_description -- -j22 -l22
+Invoking command in '/home/robot/ros2_ws/src/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/build/openarm_description
+Invoked command in '/home/robot/ros2_ws/src/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/build/openarm_description

@@ -1,0 +1,38 @@
+[0.025s] Invoking command in '/home/robot/ros2_ws/build/openarm_can': /usr/bin/cmake --build /home/robot/ros2_ws/build/openarm_can -- -j22 -l22
+[0.078s] [  7%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device.cpp.o[0m
+[0.079s] [ 14%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor.cpp.o[0m
+[0.079s] [ 21%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_device_collection.cpp.o[0m
+[0.079s] [ 28%] [32mBuilding CXX object CMakeFiles/openarm_can.dir/src/openarm/damiao_motor/dm_motor_control.cpp.o[0m
+[0.500s] [ 35%] [32m[1mLinking CXX static library libopenarm_can.a[0m
+[0.560s] [ 71%] Built target openarm_can
+[0.583s] [ 78%] [32mBuilding CXX object CMakeFiles/openarm-demo.dir/examples/demo.cpp.o[0m
+[0.584s] [ 85%] [32m[1mLinking CXX executable motor-check[0m
+[0.688s] [ 92%] Built target motor-check
+[0.983s] [100%] [32m[1mLinking CXX executable openarm-demo[0m
+[1.063s] [100%] Built target openarm-demo
+[1.075s] Invoked command in '/home/robot/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --build /home/robot/ros2_ws/build/openarm_can -- -j22 -l22
+[1.078s] Invoking command in '/home/robot/ros2_ws/build/openarm_can': /usr/bin/cmake --install /home/robot/ros2_ws/build/openarm_can
+[1.085s] -- Install configuration: ""
+[1.085s] -- Installing: /home/robot/ros2_ws/install/openarm_can/lib/libopenarm_can.a
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/damiao_motor
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_control.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_device_collection.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_device.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/damiao_motor/dm_motor_constants.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/canbus
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/canbus/can_socket.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/canbus/can_device.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/canbus/can_device_collection.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/can
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/can/socket
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/can/socket/openarm.hpp
+[1.087s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/can/socket/gripper_component.hpp
+[1.088s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/include/openarm/can/socket/arm_component.hpp
+[1.088s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets.cmake
+[1.088s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANTargets-noconfig.cmake
+[1.088s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANConfig.cmake
+[1.088s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/lib/cmake/OpenArmCAN/OpenArmCANVersion.cmake
+[1.088s] -- Up-to-date: /home/robot/ros2_ws/install/openarm_can/lib/pkgconfig/openarm-can.pc
+[1.089s] Invoked command in '/home/robot/ros2_ws/build/openarm_can' returned '0': /usr/bin/cmake --install /home/robot/ros2_ws/build/openarm_can

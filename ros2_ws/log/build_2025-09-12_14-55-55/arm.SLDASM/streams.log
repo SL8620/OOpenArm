@@ -1,0 +1,41 @@
+[0.012s] Invoking command in '/home/robot/ros2_ws/build/arm.SLDASM': /usr/bin/cmake /home/robot/ros2_ws/src/arm.SLDASM -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/arm.SLDASM
+[0.018s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.018s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[0.018s]   CMake.
+[0.018s] 
+[0.018s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.018s]   CMake that the project does not need compatibility with older versions.
+[0.018s] 
+[0.018s] [0m
+[0.073s] -- The C compiler identification is GNU 11.4.0
+[0.118s] -- The CXX compiler identification is GNU 11.4.0
+[0.127s] -- Detecting C compiler ABI info
+[0.185s] -- Detecting C compiler ABI info - done
+[0.193s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.193s] -- Detecting C compile features
+[0.194s] -- Detecting C compile features - done
+[0.199s] -- Detecting CXX compiler ABI info
+[0.282s] -- Detecting CXX compiler ABI info - done
+[0.293s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.293s] -- Detecting CXX compile features
+[0.294s] -- Detecting CXX compile features - done
+[0.304s] [31mCMake Error at CMakeLists.txt:5 (find_package):
+[0.304s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[0.304s]   asked CMake to find a package configuration file provided by "catkin", but
+[0.304s]   CMake did not find one.
+[0.305s] 
+[0.305s]   Could not find a package configuration file provided by "catkin" with any
+[0.305s]   of the following names:
+[0.305s] 
+[0.305s]     catkinConfig.cmake
+[0.305s]     catkin-config.cmake
+[0.305s] 
+[0.305s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[0.305s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[0.305s]   provides a separate development package or SDK, be sure it has been
+[0.305s]   installed.
+[0.305s] 
+[0.305s] [0m
+[0.305s] -- Configuring incomplete, errors occurred!
+[0.306s] See also "/home/robot/ros2_ws/build/arm.SLDASM/CMakeFiles/CMakeOutput.log".
+[0.307s] Invoked command in '/home/robot/ros2_ws/build/arm.SLDASM' returned '1': /usr/bin/cmake /home/robot/ros2_ws/src/arm.SLDASM -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/arm.SLDASM

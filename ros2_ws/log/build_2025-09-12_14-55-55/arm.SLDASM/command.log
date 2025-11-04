@@ -1,0 +1,2 @@
+Invoking command in '/home/robot/ros2_ws/build/arm.SLDASM': /usr/bin/cmake /home/robot/ros2_ws/src/arm.SLDASM -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/arm.SLDASM
+Invoked command in '/home/robot/ros2_ws/build/arm.SLDASM' returned '1': /usr/bin/cmake /home/robot/ros2_ws/src/arm.SLDASM -DCMAKE_INSTALL_PREFIX=/home/robot/ros2_ws/install/arm.SLDASM

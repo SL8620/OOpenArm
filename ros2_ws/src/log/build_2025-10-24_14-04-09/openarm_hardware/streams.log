@@ -1,0 +1,36 @@
+[0.022s] Invoking command in '/home/robot/ros2_ws/src/build/openarm_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/build/openarm_hardware -- -j22 -l22
+[0.070s] [ 50%] [32mBuilding CXX object CMakeFiles/openarm_hardware.dir/src/v10_simple_hardware.cpp.o[0m
+[2.118s] [100%] [32m[1mLinking CXX shared library libopenarm_hardware.so[0m
+[2.244s] [100%] Built target openarm_hardware
+[2.257s] Invoked command in '/home/robot/ros2_ws/src/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/build/openarm_hardware -- -j22 -l22
+[2.258s] Invoking command in '/home/robot/ros2_ws/src/build/openarm_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/build/openarm_hardware
+[2.268s] -- Install configuration: ""
+[2.268s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/openarm_hardware.xml
+[2.268s] -- Installing: /home/robot/ros2_ws/src/install/openarm_hardware/lib/libopenarm_hardware.so
+[2.269s] -- Set runtime path of "/home/robot/ros2_ws/src/install/openarm_hardware/lib/libopenarm_hardware.so" to ""
+[2.269s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/include
+[2.269s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/include/openarm_hardware
+[2.269s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/include/openarm_hardware/visibility_control.h
+[2.269s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/include/openarm_hardware/v10_simple_hardware.hpp
+[2.269s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/environment/library_path.sh
+[2.269s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/environment/library_path.dsv
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/ament_index/resource_index/package_run_dependencies/openarm_hardware
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/ament_index/resource_index/parent_prefix_path/openarm_hardware
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.sh
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.dsv
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/environment/path.sh
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/environment/path.dsv
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/local_setup.bash
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/local_setup.sh
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/local_setup.zsh
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/local_setup.dsv
+[2.270s] -- Installing: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/package.dsv
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/ament_index/resource_index/packages/openarm_hardware
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/openarm_hardware
+[2.270s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.271s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[2.271s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.271s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig.cmake
+[2.271s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig-version.cmake
+[2.271s] -- Up-to-date: /home/robot/ros2_ws/src/install/openarm_hardware/share/openarm_hardware/package.xml
+[2.272s] Invoked command in '/home/robot/ros2_ws/src/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/build/openarm_hardware
